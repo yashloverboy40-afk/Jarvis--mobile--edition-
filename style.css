@@ -1,125 +1,51 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+@import url('https://fonts.googleapis.com/css2?
 
-body {
-    background-color: #000000;
-    color: #64ffda;
-    font-family: 'Orbitron', sans-serif;
-    margin: 0;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+family Orbitron:wght@466;700&display swap');
 
-header {
-    text-align: center;
-    margin-bottom: 20px;
-    width: 100%;
-}
+(margin:0;padding:0;box-sizing:border-box; font-family: 'Orbitron')
 
-header h1 {
-    font-size: 2.5rem;
-    letter-spacing: 4px;
-    color: #64ffda;
-    text-shadow: 0 0 10px #64ffda;
-    margin: 0;
-}
+body{background: #000;color:#0ff;padding:20px)
 
-.core-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 180px;
-}
+header (text-align:center)
 
-.core-ring {
-    width: 140px;
-    height: 140px;
-    border: 3px solid #64ffda;
-    border-radius: 50%;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation: spin 6s linear infinite;
-    box-shadow: 0 0 15px #64ffda;
-}
+header h1{letter-spacing:6px; text-shadow:0 12px #off)
 
-.core-core {
-    width: 40px;
-    height: 40px;
-    background-color: #64ffda;
-    border-radius: 50%;
-    box-shadow: 0 0 20px #64ffda;
-}
+header p{font-size:10px;letter-spacing: 4px; opacity:.6)
 
-@keyframes spin {
-    100% {
-        transform: rotate(360deg);
-    }
-}
+.core{position:relative;width:100px; height: 160px; margin:25px auto)
 
-.status-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    width: 100%;
-    max-width: 500px;
-    margin-top: 30px;
-}
+ring(position:absolute;border:2px solid #off; border-radius: 50%; box-shadow: 0 0 15px #off)
 
-.status-item {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid #64ffda;
-    padding: 15px;
-    border-radius: 8px;
-    text-align: center;
-}
+ri(inset:0;border-top-color: transparent; animation: spin 35 linear infinite)
 
-.status-label {
-    font-size: 0.8rem;
-    color: #888;
-}
+r2[inset:20px;border-bottom-color: transparent; animation: spin 2s linear infinite reverse)
 
-.status-value {
-    font-size: 1.1rem;
-    font-weight: bold;
-    color: #64ffda;
-    margin-top: 5px;
-}
+.center{position:absolute; inset:50px; background: #eff; border-radius: 50%; box-shadow:00
 
-.status-value.locked {
-    color: #d97706;
-}
+30px #9ff; animation:pulse 1.5s infinite) @keyframes spin to transform: rotate(360deg)}}
 
-.input-container {
-    width: 100%;
-    max-width: 500px;
-    display: flex;
-    gap: 10px;
-    margin-top: 30px;
-}
+@keyframes pulse(50%{opacity:.43) core-text(text-align:center; font-size: 13px; letter-spacing:3px)
 
-input[type="text"] {
-    flex: 1;
-    background: #112249;
-    border: 1px solid #64ffda;
-    color: #64ffda;
-    padding: 15px;
-    border-radius: 5px;
-    font-family: 'Orbitron', sans-serif;
-    outline: none;
-}
+status(border:1px solid rgba(0, 255, 255, 3); background: rgba(0,255, 255, 95); padding:
 
-button {
-    background: #64ffda;
-    color: #0a192f;
-    border: none;
-    padding: 15px 25px;
-    border-radius: 5px;
-    font-weight: bold;
-    font-family: 'Orbitron', sans-serif;
-    cursor: pointer;
-}
+12px; margin:20px 6)
+
+status h2{font-size: 12px; letter-spacing:2px;margin-bottom:8px)
+
+.row(display: flex; justify-content: space-between; font-size:11px; margin:6px 0)
+
+.on(color:#efo).off(color:#f00)
+
+chat (border:1px solid rgba(0,255,255, 3); height: 150px; overflow-y:auto;padding: 10px; font-
+
+size:12px)
+
+msg(margin:6px 0; padding:6px; border-left:2px solid #eff;background: rgba(0,255,255,08))
+
+msg.user{border-left-color:#fff}
+
+input-area(display: flex; gap: 8px; margin-top:12px)
+
+input(flex:1; background: #000; border:1px solid #eff;color:#ff;padding:10px) button(background:#eff;color: #000; border: none; padding: 10px 16px; font-weight:bold)
 
 
