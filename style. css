@@ -8,7 +8,7 @@ header h1{letter-spacing:6px; text-shadow:0 12px #off)
 
 header p{font-size:19px;letter-spacing: 4px; opacity:.6)
 
-.core}position:relative;width:100px; height: 160px; margin:25px auto)
+.core}position:relative;width:100px; height: 160px; margin:25px auto}
 
 ring(position:absolute;border:2px solid #off; border-radius: 50%; box-shadow: 0 0 15px #off)
 
@@ -32,7 +32,7 @@ status h2{font-size:12px;letter-spacing:2px;margin-bottom:8px)
 
 .on(color:#0fo).off(color:#f00)
 
-chat (border:1px solid rgba(0,255,255, 3); height: 150px; overflow-y:auto;padding: 10px; font-
+chat } border:1px solid rgba(0,255,255, 3); height: 150px; overflow-y:auto;padding: 10px; font-
 
 size:12px)
 
