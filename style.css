@@ -16,7 +16,7 @@ header p{font-size:10px;letter-spacing: 4px; opacity:.6)
 
 ring(position:absolute;border:2px solid #off; border-radius: 50%; box-shadow: 0 0 15px #off)
 
-ri(inset:0;border-top-color: transparent; animation: spin 35 linear infinite)
+ri(inset:0;border-top-color: transparent; animation: spin 35s linear infinite)
 
 r2[inset:20px;border-bottom-color: transparent; animation: spin 2s linear infinite reverse)
 
