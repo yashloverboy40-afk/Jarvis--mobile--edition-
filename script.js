@@ -15,7 +15,7 @@ document.getElementById('send').onclick = async () => {
       body: JSON.stringify({ message: t })
     });
     const data = await res.json();
-    chat.lastChild.innerText = 'J.A.R.V.I.S: ' + data.reply;
+    chat.lastChild.innerText = 'J.A.R.V.I.S: ' + data.reply; speak(data.reply);
   } catch (e) {
     chat.lastChild.innerText = 'J.A.R.V.I.S: Connection failed, Boss.';
   }
@@ -28,3 +28,19 @@ function add(text, who) {
   chat.appendChild(d);
   chat.scrollTop = chat.scrollHeight;
 }
+function speak(t){
+  const u = new SpeechSynthesisUtterance(t);
+  u.rate = 1.05;
+  speechSynthesis.speak(u);
+}
+
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+const rec = new SR();
+rec.lang = 'en-US';
+const micBtn = document.getElementById('mic-btn');
+rec.onresult = (e) => {
+  input.value = e.results[0][0].transcript;
+  document.getElementById('send').click();
+};
+micBtn.onclick = () => { rec.start(); micBtn.innerText = 'LISTENING...'; };
+rec.onend = () => { micBtn.innerText = '🎙️'; };
