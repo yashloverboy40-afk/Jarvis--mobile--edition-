@@ -31,6 +31,7 @@ function add(text, who) {
 function speak(t){
   const u = new SpeechSynthesisUtterance(t);
   u.rate = 1.05;
+  u.pitch = 0.85;
   speechSynthesis.speak(u);
 }
 
