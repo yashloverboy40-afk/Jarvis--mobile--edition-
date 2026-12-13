@@ -44,6 +44,6 @@ rec.onresult = (e) => {
   document.getElementById('send').click();
 };
 micBtn.onclick = () => { speechSynthesis.cancel(); rec.start(); micBtn.innerText = 'LISTENING...'; };
-rec.onerror = (e) => alert(e.error);
+
 rec.onspeechstart = () => speechSynthesis.cancel();
-rec.onend = () => { rec.start(); };
+rec.onend = () => { micBtn.innerText = '🎙️'; };
