@@ -37,7 +37,7 @@ function speak(t){
 
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 const rec = new SR();
-rec.lang = 'en-US';
+rec.lang = 'te-IN';
 const micBtn = document.getElementById('mic-btn');
 rec.onresult = (e) => {
   input.value = e.results[0][0].transcript;
@@ -45,3 +45,4 @@ rec.onresult = (e) => {
 };
 micBtn.onclick = () => { speechSynthesis.cancel(); rec.start(); micBtn.innerText = 'LISTENING...'; };
 rec.onend = () => { micBtn.innerText = '🎙️'; };
+rec.onerror = (e) => alert(e.error);
