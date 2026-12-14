@@ -51,3 +51,9 @@ micBtn.onclick = () => { speechSynthesis.cancel(); rec.start(); micBtn.innerText
 
 rec.onspeechstart = () => speechSynthesis.cancel();
 rec.onend = () => { micBtn.innerText = '🎙️'; };
+const langBtn = document.getElementById('lang-btn');
+langBtn.onclick = () => {
+  const isTe = rec.lang === 'te-IN';
+  rec.lang = isTe ? 'en-US' : 'te-IN';
+  langBtn.innerText = isTe ? 'EN' : 'TE';
+};
