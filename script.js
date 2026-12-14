@@ -35,7 +35,7 @@ function speak(t) {
   const v = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang.slice(0, 2)));
   if (v) u.voice = v;
   u.rate = 1.05;
-  u.pitch = 0.85;
+  u.pitch = 0.1;
   speechSynthesis.speak(u);
 }
 
