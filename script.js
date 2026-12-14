@@ -28,8 +28,12 @@ function add(text, who) {
   chat.appendChild(d);
   chat.scrollTop = chat.scrollHeight;
 }
-function speak(t){
+function speak(t) {
+  const lang = /[\u0C00-\u0C7F]/.test(t) ? 'te-IN' : 'en-US';
   const u = new SpeechSynthesisUtterance(t);
+  u.lang = lang;
+  const v = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang.slice(0, 2)));
+  if (v) u.voice = v;
   u.rate = 1.05;
   u.pitch = 0.85;
   speechSynthesis.speak(u);
