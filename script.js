@@ -100,7 +100,7 @@ if (SR && micBtn) {
   rec.onresult = (e) => {
     const t = e.results[0][0].transcript;
     add('YOU: ' + t, 'user');
-    askGemini(t);
+    
   };
   micBtn.onclick = () => { speechSynthesis.cancel(); rec.start(); micBtn.innerText = 'LISTENING...'; };
   rec.onend = () => { micBtn.innerText = '🎙️'; };
