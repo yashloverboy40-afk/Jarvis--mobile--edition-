@@ -35,7 +35,7 @@ async function callModels(contents) {
       const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + m + ":generateContent?key=" + API_KEY, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ contents: contents })
+        JSON.stringify({ contents: contents })
       });
       const data = await res.json();
       if (data.error) {
