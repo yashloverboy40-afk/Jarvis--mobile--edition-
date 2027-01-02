@@ -1,4 +1,5 @@
 // 1. API KEY & MODELS
+window.onerror = (m, s, l) => alert(m + ' line ' + l);
 let API_KEY = localStorage.getItem('jarvis_key');
 if (!API_KEY) {
   API_KEY = prompt('Enter your Gemini API Key:');
