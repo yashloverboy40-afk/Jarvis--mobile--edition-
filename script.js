@@ -14,7 +14,7 @@ const chat = document.getElementById('chat');
 const input = document.getElementById('msg');
 const micBtn = document.getElementById('mic-btn');
 const clearBtn = document.getElementById('clear-btn');
-const camBtn = document.getElementById('cam-btn');
+const clearBtn = document.getElementById('clear-btn') || document.createElement('button');
 const imgInput = document.getElementById('img-input');
 
 function add(t, w) {
@@ -100,10 +100,10 @@ if (SR && micBtn) {
   rec.onresult = (e) => {
     const t = e.results[0][0].transcript;
     add('YOU: ' + t, 'user');
-    
+        askGemini(t);
   };
   micBtn.onclick = () => { speechSynthesis.cancel(); rec.start(); micBtn.innerText = 'LISTENING...'; };
-  rec.onend = () => { micBtn.innerText = '🎙️'; };
+    rec.onend = () => { micBtn.innerText = '🎤'; };
 }
 
 let voices = [];
