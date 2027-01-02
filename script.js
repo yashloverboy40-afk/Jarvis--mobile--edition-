@@ -136,3 +136,4 @@ clearBtn.onclick = () => {
   saveMemory();
   chat.innerHTML = '';
   add('SYSTEM: Memory cleared.', 'ai');
+  alert('end reached');
