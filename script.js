@@ -1,4 +1,3 @@
-alert('test');
 // 1. API KEY & MODELS
 window.onerror = (m, s, l) => alert(m + ' line ' + l);
 alert('script loaded');
@@ -8,6 +7,7 @@ if (!API_KEY) {
   if (API_KEY) localStorage.setItem('jarvis_key', API_KEY);
 }
 const MODELS = ["gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-flash-latest"];
+alert('after models');
 
 // 2. MEMORY
 let MEMORY = JSON.parse(localStorage.getItem('jarvis_memory') || '[]');
