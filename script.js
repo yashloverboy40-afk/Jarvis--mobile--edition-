@@ -17,7 +17,7 @@ const chat = document.getElementById('chat');
 const input = document.getElementById('msg');
 const micBtn = document.getElementById('mic-btn');
 const clearBtn = document.getElementById('clear-btn') || document.createElement('button');
-
+const camBtn = document.getElementById('cam-btn');
 const imgInput = document.getElementById('img-input');
 
 function add(t, w) {
