@@ -13,7 +13,7 @@ function saveMemory() { localStorage.setItem('jarvis_memory', JSON.stringify(MEM
 const chat = document.getElementById('chat');
 const input = document.getElementById('msg');
 const micBtn = document.getElementById('mic-btn');
-const clearBtn = document.getElementById('clear-btn');
+const clearBtn = document.getElementById('clear-btn') || document.createElement('button');
 const clearBtn = document.getElementById('clear-btn') || document.createElement('button');
 const imgInput = document.getElementById('img-input');
 
