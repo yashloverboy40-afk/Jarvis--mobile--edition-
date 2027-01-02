@@ -59,7 +59,7 @@ async function askGemini(p) {
     MEMORY.push({ role: 'model', parts: [{ text: reply }] });
     saveMemory();
     chat.lastChild.innerText = 'J.A.R.V.I.S: ' + reply;
-    speak(reply);
+    
   } catch (e) {
     chat.lastChild.innerText = 'J.A.R.V.I.S: ERROR - ' + e.message;
   }
@@ -86,7 +86,7 @@ async function askVision(base64, mime, q) {
   try {
     const reply = await callModels([{ role: 'user', parts: [{ text: q }, { inline_data: { mime_type: mime, data: base64 } }] }]);
     chat.lastChild.innerText = 'J.A.R.V.I.S: ' + reply;
-    speak(reply);
+    
   } catch (e) {
     chat.lastChild.innerText = 'J.A.R.V.I.S: ERROR - ' + e.message;
   }
